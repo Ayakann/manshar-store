@@ -15,13 +15,11 @@ Shoppers spin each garment, pick a colour and size, and order with cash on deliv
 
 ## السيستم ماشي إزاي | How it works
 
-```mermaid
-flowchart LR
-  A["الزبون يلف القطعة<br/>ويختار اللون والمقاس"] --> B["السلة<br/>والشحن حسب المحافظة"]
-  B --> C["الاسم والموبايل والعنوان<br/>والدفع عند الاستلام"]
-  C --> D["الطلب ينزل<br/>في Google Sheet"]
-  D --> E["صاحب البراند يأكد<br/>ويشحن"]
-```
+1. **الزبون يلف القطعة** ويختار اللون والمقاس / The shopper spins a garment and picks a colour and size
+2. **السلة تحسب الإجمالي** والشحن حسب المحافظة / The cart adds shipping for their governorate
+3. **يكتب اسمه وموبايله وعنوانه**، والدفع عند الاستلام / They enter their details and choose cash on delivery
+4. **الطلب ينزل في Google Sheet** عند صاحب البراند / The order lands in the brand's Google Sheet
+5. **البراند يأكد ويشحن** ويتابع حالة الطلب / The brand confirms, ships and tracks the status
 
 **من الموبايل، من أول القطعة لحد التأكيد:**
 
