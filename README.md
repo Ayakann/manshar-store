@@ -8,7 +8,7 @@ Shoppers spin each garment, pick a colour and size, and order with cash on deliv
 
 | القطعة بتلف 360 درجة | الطبعة من الضهر |
 |---|---|
-| <img src="images/spin.gif" alt="هودي 3D بيلف" width="380"> | <img src="images/tee-back.jpg" alt="ضهر تيشيرت بطبعة" width="560"> |
+| <img src="images/spin.gif" alt="هودي 3D بيلف" width="420"> | <img src="images/tee-back.jpg" alt="ضهر تيشيرت بطبعة" width="420"> |
 
 ## السيستم ماشي إزاي | How it works
 
